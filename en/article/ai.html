@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 编程实战：从一句提示词到可运行的全栈应用 · AI Tools Hub</title>
+<meta name="description" content="记录用 AI 编程工具搭建一个全栈应用的真实过程，并对比 Cursor、Claude Code 与 v0 的差异。">
+<meta name="theme-color" content="#5b5bd6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI 编程实战：从一句提示词到可运行的全栈应用 · AI Tools Hub">
+<meta property="og:description" content="记录用 AI 编程工具搭建一个全栈应用的真实过程，并对比 Cursor、Claude Code 与 v0 的差异。">
+<meta property="og:site_name" content="AI Tools Hub">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="AI Tools Hub">
+      <span class="brand-mark" aria-hidden="true">AI</span>
+      <span class="brand-text">AI Tools Hub</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="../index.html">Tools</a>
+      <a href="../videos.html">Videos</a>
+      <a href="../articles.html" class="active" aria-current="page">Articles</a>
+    </nav>
+    <form class="header-search" action="../index.html" method="get" role="search">
+      <input type="search" name="q" placeholder="Search AI tools…" aria-label="Search AI tools…" data-search-input>
+      <button type="submit">Search</button>
+    </form>
+    <a class="lang-switch" href="../../article/ai.html" title="切换到中文" hreflang="zh-CN">中文</a>
+  </div>
+</header>
+<main id="main" class="site-main">
+<div class="container article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../articles.html">Articles</a>
+    <span aria-hidden="true">/</span><span class="current">AI 编程实战：从一句提示词到可运行的全栈应用</span>
+  </nav>
+
+  <article class="article">
+    <header class="article-header">
+      <h1>AI 编程实战：从一句提示词到可运行的全栈应用</h1>
+      <div class="article-meta">
+        <span class="muted">2026-10-21</span>
+        <span class="chip chip-sm">AI编程</span><span class="chip chip-sm">Cursor</span><span class="chip chip-sm">实战</span>
+      </div>
+    </header>
+
+    <a class="video-banner" href="https://www.bilibili.com/video/BV1xx411c7mD" target="_blank" rel="noopener">
+      <span class="video-banner-fallback" aria-hidden="true">▶</span>
+      <span class="video-banner-text">
+        <strong>我用 AI 造了个 AI 工具导航站：从想法到上线全记录</strong>
+        <span class="muted">Watch on Bilibili ↗</span>
+      </span>
+    </a>
+
+    <div class="markdown-body"><h2>实测目标</h2>
+<p>这次的目标很具体：<strong>用 AI 把一个「待办清单」网页应用从零做出来</strong>，包含前端界面、后端接口和数据存储。</p>
+<h2>三款工具的真实分工</h2>
+<h3>Cursor —— 主力开发</h3>
+<ul>
+<li>优点：全代码库理解好，改多文件时上下文不容易丢。</li>
+<li>用法：先让它生成项目骨架，再逐步补功能，配合 <code>@文件</code> 引用很关键。</li>
+</ul>
+<h3>Claude Code —— 复杂重构</h3>
+<ul>
+<li>优点：终端里直接跑，适合大范围重构和批量改动。</li>
+<li>用法：把任务拆成小步骤，让它一步步提交，方便你随时回滚。</li>
+</ul>
+<h3>v0 —— 快速原型</h3>
+<ul>
+<li>优点：几秒钟出 UI，适合先把界面轮廓定下来。</li>
+<li>缺点：复杂交互还是要回到代码编辑器里补。</li>
+</ul>
+<h2>一个有效的工作流</h2>
+<ol>
+<li>用 <strong>v0</strong> 快速生成界面草稿</li>
+<li>把草稿导入 <strong>Cursor</strong>，补上数据逻辑</li>
+<li>用 <strong>Claude Code</strong> 做一轮重构和测试</li>
+<li>人工审查关键逻辑与安全问题</li>
+</ol>
+<h2>关键提醒</h2>
+<ul>
+<li><strong>永远审查 AI 生成的代码</strong>：尤其是鉴权、SQL 拼接和文件上传部分。</li>
+<li><strong>让 AI 写测试</strong>：它会帮你发现很多自己想不到的边界情况。</li>
+<li><strong>保持小步提交</strong>：出问题时能快速定位是哪一步引入的。</li>
+</ul>
+<p>完整操作见视频，代码细节我会放在后续文章里。</p>
+</div>
+  </article>
+
+  <div class="article-back"><a href="../articles.html">← Back to articles</a></div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span> AI Tools Hub</p>
+      <p class="muted">Curated AI tools, one click away</p>
+      <p class="muted small">Static site · ready for GitHub Pages</p>
+    </div>
+    <div class="footer-meta">
+      <p><strong>118</strong> AI tools curated</p>
+      <p><a href="https://space.bilibili.com/" target="_blank" rel="noopener">↗ My Bilibili channel</a></p>
+      <p class="muted">© 2026 AI Tools Hub · Navigation only; all content rights belong to the respective tool owners</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

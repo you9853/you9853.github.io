@@ -1,0 +1,2206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 工具导航</title>
+<meta name="description" content="精选 AI 工具导航，支持搜索、分类和视频文章。">
+<meta name="theme-color" content="#5b5bd6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI 工具导航">
+<meta property="og:description" content="精选 AI 工具导航，支持搜索、分类和视频文章。">
+<meta property="og:site_name" content="AI 工具导航">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="AI 工具导航">
+      <span class="brand-mark" aria-hidden="true">AI</span>
+      <span class="brand-text">AI 工具导航</span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="index.html" class="active" aria-current="page">工具库</a>
+      <a href="videos.html">视频</a>
+      <a href="articles.html">文章</a>
+    </nav>
+    <form class="header-search" action="index.html" method="get" role="search">
+      <input type="search" name="q" placeholder="搜索 AI 工具…" aria-label="搜索 AI 工具…" data-search-input>
+      <button type="submit">搜索</button>
+    </form>
+    <a class="lang-switch" href="en/index.html" title="Switch to English" hreflang="en">EN</a>
+  </div>
+</header>
+<main id="main" class="site-main">
+<section class="hero">
+  <div class="container hero-inner">
+    <span class="hero-badge"><span class="dot" aria-hidden="true"></span>AI 工具导航 · 个人精选</span>
+    <h1 class="hero-title">精选优质 AI 工具，一站直达</h1>
+    <p class="hero-sub">已收录 <strong>118</strong> 款优质 AI 工具，覆盖对话、绘画、视频、编程、办公等场景</p>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">118</span><span class="stat-label">收录工具</span></div>
+      <div class="stat"><span class="stat-num">12</span><span class="stat-label">分类</span></div>
+      <div class="stat"><span class="stat-num">4</span><span class="stat-label">视频</span></div>
+      <div class="stat"><span class="stat-num">3</span><span class="stat-label">文章</span></div>
+    </div>
+    <form class="hero-search" action="index.html" method="get" role="search" data-search-form>
+      <input id="liveSearch" type="search" name="q" value="" placeholder="搜索工具名称、简介或标签，如「视频」「编程」「翻译」" aria-label="搜索工具名称、简介或标签，如「视频」「编程」「翻译」" autocomplete="off" data-search-input>
+      <button type="submit">搜索</button>
+    </form>
+    <div class="quick-tags">
+      <span class="muted">热门：</span>
+      <a class="chip chip-ghost" href="index.html?q=%E5%AF%B9%E8%AF%9D" data-filter="q" data-value="对话">对话</a>
+      <a class="chip chip-ghost" href="index.html?q=%E7%BB%98%E7%94%BB" data-filter="q" data-value="绘画">绘画</a>
+      <a class="chip chip-ghost" href="index.html?q=%E8%A7%86%E9%A2%91" data-filter="q" data-value="视频">视频</a>
+      <a class="chip chip-ghost" href="index.html?q=%E7%BC%96%E7%A8%8B" data-filter="q" data-value="编程">编程</a>
+      <a class="chip chip-ghost" href="index.html?q=%E9%9F%B3%E4%B9%90" data-filter="q" data-value="音乐">音乐</a>
+      <a class="chip chip-ghost" href="index.html?q=%E7%BF%BB%E8%AF%91" data-filter="q" data-value="翻译">翻译</a>
+      <a class="chip chip-ghost" href="index.html?q=PPT" data-filter="q" data-value="PPT">PPT</a>
+      <a class="chip chip-ghost" href="index.html?q=%E5%86%99%E4%BD%9C" data-filter="q" data-value="写作">写作</a>
+    </div>
+  </div>
+</section>
+
+<div class="container filters">
+  <div class="filter-bar" role="group" aria-label="分类">
+    <span class="filter-label">分类</span>
+    <a class="chip active" href="index.html" data-filter="category" data-value="">全部</a>
+    <a class="chip" href="index.html?category=chat" data-filter="category" data-value="chat">💬 AI 对话助手 <span class="chip-count">12</span></a>
+      <a class="chip" href="index.html?category=image" data-filter="category" data-value="image">🎨 AI 绘画 · 图像 <span class="chip-count">11</span></a>
+      <a class="chip" href="index.html?category=video" data-filter="category" data-value="video">🎬 AI 视频生成 <span class="chip-count">11</span></a>
+      <a class="chip" href="index.html?category=audio" data-filter="category" data-value="audio">🎵 AI 音频 · 音乐 <span class="chip-count">9</span></a>
+      <a class="chip" href="index.html?category=coding" data-filter="category" data-value="coding">⌨️ AI 编程开发 <span class="chip-count">13</span></a>
+      <a class="chip" href="index.html?category=writing" data-filter="category" data-value="writing">✍️ AI 写作 <span class="chip-count">7</span></a>
+      <a class="chip" href="index.html?category=office" data-filter="category" data-value="office">📊 AI 办公 · 演示 <span class="chip-count">9</span></a>
+      <a class="chip" href="index.html?category=search" data-filter="category" data-value="search">🔎 AI 搜索 <span class="chip-count">8</span></a>
+      <a class="chip" href="index.html?category=design" data-filter="category" data-value="design">🖌️ AI 设计 <span class="chip-count">9</span></a>
+      <a class="chip" href="index.html?category=agent" data-filter="category" data-value="agent">🤖 AI Agent · 自动化 <span class="chip-count">9</span></a>
+      <a class="chip" href="index.html?category=platform" data-filter="category" data-value="platform">🧩 大模型 · API 平台 <span class="chip-count">10</span></a>
+      <a class="chip" href="index.html?category=research" data-filter="category" data-value="research">📚 AI 学习 · 科研 <span class="chip-count">10</span></a>
+  </div>
+
+  <div class="filter-bar" role="group" aria-label="价格">
+    <span class="filter-label">价格</span>
+    <a class="chip" href="index.html" data-filter="pricing" data-value="">全部</a>
+    <a class="chip" href="index.html?pricing=free" data-filter="pricing" data-value="free">免费</a>
+    <a class="chip" href="index.html?pricing=freemium" data-filter="pricing" data-value="freemium">免费增值</a>
+    <a class="chip" href="index.html?pricing=paid" data-filter="pricing" data-value="paid">付费</a>
+  </div>
+
+  <div class="section-head">
+    <h2>工具库</h2>
+    <span class="muted" id="resultCount">118 个工具</span>
+  </div>
+
+  <div class="tool-grid" id="toolGrid"
+       data-count-keyword="关键词 “{q}” · {n} 个工具"
+       data-count-plain="{n} 个工具"
+       data-empty="没有找到匹配的工具，换个关键词或筛选条件试试～">
+      <article class="tool-card" data-search="ChatGPT OpenAI 旗舰对话助手，基于 GPT-5 系列，支持联网搜索、图像生成、数据分析与智能体任务。 对话,大模型,OpenAI AI 对话助手 AI 对话助手 AI Chat Assistants ChatGPT OpenAI's flagship assistant powered by GPT-5, with web search, image generation, data analysis and agentic tasks." data-category="chat" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/chatgpt.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(139, 62%, 52%)" aria-hidden="true">C</span>
+      <div class="tool-title">
+        <h3>ChatGPT</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">OpenAI 旗舰对话助手，基于 GPT-5 系列，支持联网搜索、图像生成、数据分析与智能体任务。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Claude Anthropic 出品的 AI 助手，擅长长文写作、推理与代码，Opus / Sonnet 系列能力强劲。 对话,长文写作,Anthropic AI 对话助手 AI 对话助手 AI Chat Assistants Claude Anthropic's AI assistant known for long-form writing, reasoning and coding, with the Opus and Sonnet models." data-category="chat" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/claude.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(230, 62%, 52%)" aria-hidden="true">C</span>
+      <div class="tool-title">
+        <h3>Claude</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">Anthropic 出品的 AI 助手，擅长长文写作、推理与代码，Opus / Sonnet 系列能力强劲。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Google Gemini 谷歌多模态 AI 助手，深度整合搜索与 Workspace，支持图像、音频、视频理解。 对话,多模态,谷歌 AI 对话助手 AI 对话助手 AI Chat Assistants Google Gemini Google's multimodal assistant deeply integrated with Search and Workspace, understanding images, audio and video." data-category="chat" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/google-gemini.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(188, 62%, 52%)" aria-hidden="true">G</span>
+      <div class="tool-title">
+        <h3>Google Gemini</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">谷歌多模态 AI 助手，深度整合搜索与 Workspace，支持图像、音频、视频理解。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="DeepSeek 深度求索国产大模型，推理能力突出，中文友好，可免费使用。 对话,推理,国产 AI 对话助手 AI 对话助手 AI Chat Assistants DeepSeek A reasoning-focused LLM from DeepSeek with strong math and coding skills, free to use." data-category="chat" data-pricing="free">
+  <a class="tool-card-link" href="tool/deepseek.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(84, 62%, 52%)" aria-hidden="true">D</span>
+      <div class="tool-title">
+        <h3>DeepSeek</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">深度求索国产大模型，推理能力突出，中文友好，可免费使用。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Kimi 月之暗面出品，超长上下文，擅长长文档解析、联网搜索与深度研究。 对话,长文本,国产 AI 对话助手 AI 对话助手 AI Chat Assistants Kimi Moonshot AI's assistant with ultra-long context for long documents, web search and deep research." data-category="chat" data-pricing="free">
+  <a class="tool-card-link" href="tool/kimi.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(154, 62%, 52%)" aria-hidden="true">K</span>
+      <div class="tool-title">
+        <h3>Kimi</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">月之暗面出品，超长上下文，擅长长文档解析、联网搜索与深度研究。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Midjourney 顶级 AI 绘画工具，艺术质感出众，适合插画、概念设计与视觉创意。 绘画,插画,艺术 AI 绘画 · 图像 AI 绘画 · 图像 AI Image &amp; Art Midjourney A leading AI image generator with exceptional artistic quality for illustrations and concept art." data-category="image" data-pricing="paid">
+  <a class="tool-card-link" href="tool/midjourney.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(192, 62%, 52%)" aria-hidden="true">M</span>
+      <div class="tool-title">
+        <h3>Midjourney</h3>
+        <span class="tool-cat">🎨 AI 绘画 · 图像</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">顶级 AI 绘画工具，艺术质感出众，适合插画、概念设计与视觉创意。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="即梦 AI 字节跳动 AI 图像 / 视频创作平台，中文提示词友好，出图效率高。 绘画,国产,字节跳动 AI 绘画 · 图像 AI 绘画 · 图像 AI Image &amp; Art Jimeng AI ByteDance's AI image and video studio with friendly Chinese prompts and fast output." data-category="image" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/ai.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(173, 62%, 52%)" aria-hidden="true">即</span>
+      <div class="tool-title">
+        <h3>即梦 AI</h3>
+        <span class="tool-cat">🎨 AI 绘画 · 图像</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">字节跳动 AI 图像 / 视频创作平台，中文提示词友好，出图效率高。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Runway 专业 AI 视频生成与编辑平台，Gen 系列模型，接近影视级效果。 视频,生成,编辑 AI 视频生成 AI 视频生成 AI Video Generation Runway A professional AI video generation and editing platform with cinematic Gen models." data-category="video" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/runway.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(316, 62%, 52%)" aria-hidden="true">R</span>
+      <div class="tool-title">
+        <h3>Runway</h3>
+        <span class="tool-cat">🎬 AI 视频生成</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">专业 AI 视频生成与编辑平台，Gen 系列模型，接近影视级效果。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="可灵 AI 快手视频生成大模型，画面稳定、运动自然，支持图生视频与口型驱动。 视频,快手,国产 AI 视频生成 AI 视频生成 AI Video Generation Kling AI Kuaishou's video model with stable motion, image-to-video and lip sync." data-category="video" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/ai-2.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(346, 62%, 52%)" aria-hidden="true">可</span>
+      <div class="tool-title">
+        <h3>可灵 AI</h3>
+        <span class="tool-cat">🎬 AI 视频生成</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">快手视频生成大模型，画面稳定、运动自然，支持图生视频与口型驱动。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Suno AI 音乐生成平台，一句描述即可生成带人声的完整歌曲。 音乐,作曲,歌曲 AI 音频 · 音乐 AI 音频 · 音乐 AI Audio &amp; Music Suno Generate complete songs with vocals from a single text prompt." data-category="audio" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/suno.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(211, 62%, 52%)" aria-hidden="true">S</span>
+      <div class="tool-title">
+        <h3>Suno</h3>
+        <span class="tool-cat">🎵 AI 音频 · 音乐</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">AI 音乐生成平台，一句描述即可生成带人声的完整歌曲。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="ElevenLabs 顶级 AI 语音合成与配音平台，情感自然，支持多语言与声音克隆。 语音合成,配音,克隆 AI 音频 · 音乐 AI 音频 · 音乐 AI Audio &amp; Music ElevenLabs Top-tier AI voice synthesis and dubbing with natural emotion and voice cloning." data-category="audio" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/elevenlabs.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(183, 62%, 52%)" aria-hidden="true">E</span>
+      <div class="tool-title">
+        <h3>ElevenLabs</h3>
+        <span class="tool-cat">🎵 AI 音频 · 音乐</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">顶级 AI 语音合成与配音平台，情感自然，支持多语言与声音克隆。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="GitHub Copilot 应用最广泛的 AI 编程助手，支持多 IDE 与整行 / 整函数补全。 代码补全,IDE AI 编程开发 AI 编程开发 AI Coding &amp; Dev GitHub Copilot The most widely used AI coding assistant with multi-IDE support and inline completion." data-category="coding" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/github-copilot.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(111, 62%, 52%)" aria-hidden="true">G</span>
+      <div class="tool-title">
+        <h3>GitHub Copilot</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">应用最广泛的 AI 编程助手，支持多 IDE 与整行 / 整函数补全。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Cursor AI 优先的代码编辑器，支持全代码库理解与智能体式开发工作流。 编辑器,智能体,全库理解 AI 编程开发 AI 编程开发 AI Coding &amp; Dev Cursor An AI-first code editor with full-codebase understanding and agentic workflows." data-category="coding" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/cursor.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(38, 62%, 52%)" aria-hidden="true">C</span>
+      <div class="tool-title">
+        <h3>Cursor</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">AI 优先的代码编辑器，支持全代码库理解与智能体式开发工作流。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Gamma AI 一键生成精美 PPT、文档与网页，排版设计出色。 PPT,演示,文档 AI 办公 · 演示 AI 办公 · 演示 AI Productivity &amp; Slides Gamma Generate polished presentations, documents and webpages from a prompt." data-category="office" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/gamma.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(183, 62%, 52%)" aria-hidden="true">G</span>
+      <div class="tool-title">
+        <h3>Gamma</h3>
+        <span class="tool-cat">📊 AI 办公 · 演示</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">AI 一键生成精美 PPT、文档与网页，排版设计出色。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Perplexity AI 搜索引擎，答案附带引用来源，支持深度研究与联网。 搜索,引用来源 AI 搜索 AI 搜索 AI Search Perplexity An AI search engine with cited answers, deep research and live web access." data-category="search" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/perplexity.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(58, 62%, 52%)" aria-hidden="true">P</span>
+      <div class="tool-title">
+        <h3>Perplexity</h3>
+        <span class="tool-cat">🔎 AI 搜索</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">AI 搜索引擎，答案附带引用来源，支持深度研究与联网。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="秘塔 AI 搜索 无广告的中文 AI 搜索，支持学术检索与结构化结果。 搜索,中文,学术 AI 搜索 AI 搜索 AI Search Metaso Ad-free Chinese AI search with an academic mode and structured results." data-category="search" data-pricing="free">
+  <a class="tool-card-link" href="tool/ai-5.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(98, 62%, 52%)" aria-hidden="true">秘</span>
+      <div class="tool-title">
+        <h3>秘塔 AI 搜索</h3>
+        <span class="tool-cat">🔎 AI 搜索</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">无广告的中文 AI 搜索，支持学术检索与结构化结果。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Hugging Face 全球最大的开源模型与数据集社区，支持在线推理与模型托管。 开源,模型社区,数据集 大模型 · API 平台 大模型 · API 平台 LLM &amp; API Platforms Hugging Face The largest open community for models and datasets, with hosted inference." data-category="platform" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/hugging-face.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(272, 62%, 52%)" aria-hidden="true">H</span>
+      <div class="tool-title">
+        <h3>Hugging Face</h3>
+        <span class="tool-cat">🧩 大模型 · API 平台</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">全球最大的开源模型与数据集社区，支持在线推理与模型托管。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="NotebookLM 谷歌 AI 笔记工具，基于你的资料问答、总结并生成播客音频。 笔记,问答,谷歌 AI 学习 · 科研 AI 学习 · 科研 AI Learning &amp; Research NotebookLM Google's AI notebook that answers from your sources and generates podcast audio." data-category="research" data-pricing="free">
+  <a class="tool-card-link" href="tool/notebooklm.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(236, 62%, 52%)" aria-hidden="true">N</span>
+      <div class="tool-title">
+        <h3>NotebookLM</h3>
+        <span class="tool-cat">📚 AI 学习 · 科研</span>
+      </div>
+      <span class="badge badge-hot">推荐</span>
+    </div>
+    <p class="tool-desc">谷歌 AI 笔记工具，基于你的资料问答、总结并生成播客音频。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="豆包 字节跳动 AI 助手，支持多模态对话、语音通话、AI 搜索与图像生成。 对话,多模态,字节跳动 AI 对话助手 AI 对话助手 AI Chat Assistants Doubao ByteDance's multimodal assistant with voice chat, AI search and image generation." data-category="chat" data-pricing="free">
+  <a class="tool-card-link" href="tool/t-125.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(103, 62%, 52%)" aria-hidden="true">豆</span>
+      <div class="tool-title">
+        <h3>豆包</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">字节跳动 AI 助手，支持多模态对话、语音通话、AI 搜索与图像生成。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="通义千问 阿里 Qwen 大模型，中文能力强，支持多模态、文档处理与智能体。 对话,中文,阿里 AI 对话助手 AI 对话助手 AI Chat Assistants Qwen Alibaba's Qwen model with strong Chinese and multimodal abilities, plus document and agent features." data-category="chat" data-pricing="free">
+  <a class="tool-card-link" href="tool/t-126.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(138, 62%, 52%)" aria-hidden="true">通</span>
+      <div class="tool-title">
+        <h3>通义千问</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">阿里 Qwen 大模型，中文能力强，支持多模态、文档处理与智能体。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="文心一言 百度大模型助手，整合百度搜索生态，支持插件、作图与文档问答。 对话,百度 AI 对话助手 AI 对话助手 AI Chat Assistants ERNIE Bot Baidu's AI assistant integrated with Baidu Search, plugins and document Q&amp;A." data-category="chat" data-pricing="free">
+  <a class="tool-card-link" href="tool/t-127.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(172, 62%, 52%)" aria-hidden="true">文</span>
+      <div class="tool-title">
+        <h3>文心一言</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">百度大模型助手，整合百度搜索生态，支持插件、作图与文档问答。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="智谱清言 智谱 AI 的 GLM 对话助手，支持联网、绘图、代码与智能体。 对话,GLM,国产 AI 对话助手 AI 对话助手 AI Chat Assistants ChatGLM Zhipu AI's GLM assistant with web access, image generation, coding and agents." data-category="chat" data-pricing="free">
+  <a class="tool-card-link" href="tool/t-128.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(186, 62%, 52%)" aria-hidden="true">智</span>
+      <div class="tool-title">
+        <h3>智谱清言</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">智谱 AI 的 GLM 对话助手，支持联网、绘图、代码与智能体。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Microsoft Copilot 微软 AI 助手，整合 Office 与 Windows，支持联网搜索与图像生成。 对话,微软 AI 对话助手 AI 对话助手 AI Chat Assistants Microsoft Copilot Microsoft's AI companion integrated with Office and Windows, with web search and image creation." data-category="chat" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/microsoft-copilot.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(242, 62%, 52%)" aria-hidden="true">M</span>
+      <div class="tool-title">
+        <h3>Microsoft Copilot</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">微软 AI 助手，整合 Office 与 Windows，支持联网搜索与图像生成。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Meta AI Meta 基于 Llama 模型的 AI 助手，可在 WhatsApp / Instagram 等产品中使用。 对话,Llama AI 对话助手 AI 对话助手 AI Chat Assistants Meta AI Meta's Llama-powered assistant available across WhatsApp, Instagram and Facebook." data-category="chat" data-pricing="free">
+  <a class="tool-card-link" href="tool/meta-ai.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(291, 62%, 52%)" aria-hidden="true">M</span>
+      <div class="tool-title">
+        <h3>Meta AI</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Meta 基于 Llama 模型的 AI 助手，可在 WhatsApp / Instagram 等产品中使用。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Le Chat (Mistral) Mistral AI 对话助手，基于开源模型，响应迅速，多语言支持好。 对话,开源,Mistral AI 对话助手 AI 对话助手 AI Chat Assistants Le Chat (Mistral) Mistral AI's fast, multilingual assistant built on open models." data-category="chat" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/le-chat-mistral.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(328, 62%, 52%)" aria-hidden="true">L</span>
+      <div class="tool-title">
+        <h3>Le Chat (Mistral)</h3>
+        <span class="tool-cat">💬 AI 对话助手</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Mistral AI 对话助手，基于开源模型，响应迅速，多语言支持好。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Stable Diffusion 开源图像生成模型，可本地部署，配合 WebUI / ComfyUI 实现完全可控的出图流程。 绘画,开源,本地部署 AI 绘画 · 图像 AI 绘画 · 图像 AI Image &amp; Art Stable Diffusion An open-source image model that runs locally with WebUI or ComfyUI for full control." data-category="image" data-pricing="free">
+  <a class="tool-card-link" href="tool/stable-diffusion.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(280, 62%, 52%)" aria-hidden="true">S</span>
+      <div class="tool-title">
+        <h3>Stable Diffusion</h3>
+        <span class="tool-cat">🎨 AI 绘画 · 图像</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">开源图像生成模型，可本地部署，配合 WebUI / ComfyUI 实现完全可控的出图流程。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Flux Black Forest Labs 开源图像模型，写实质量与文字渲染表现优秀。 绘画,开源,写实 AI 绘画 · 图像 AI 绘画 · 图像 AI Image &amp; Art Flux Black Forest Labs' open image model with strong photorealism and in-image text rendering." data-category="image" data-pricing="free">
+  <a class="tool-card-link" href="tool/flux.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(145, 62%, 52%)" aria-hidden="true">F</span>
+      <div class="tool-title">
+        <h3>Flux</h3>
+        <span class="tool-cat">🎨 AI 绘画 · 图像</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Black Forest Labs 开源图像模型，写实质量与文字渲染表现优秀。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="GPT Image / DALL·E OpenAI 图像生成能力，理解复杂提示词，画面文字准确度高。 绘画,OpenAI AI 绘画 · 图像 AI 绘画 · 图像 AI Image &amp; Art GPT Image / DALL·E OpenAI's image generation with strong prompt understanding and accurate in-image text." data-category="image" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/gpt-image-dall-e.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(78, 62%, 52%)" aria-hidden="true">G</span>
+      <div class="tool-title">
+        <h3>GPT Image / DALL·E</h3>
+        <span class="tool-cat">🎨 AI 绘画 · 图像</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">OpenAI 图像生成能力，理解复杂提示词，画面文字准确度高。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Adobe Firefly Adobe 生成式图像工具，训练数据合规、可商用，深度集成 Photoshop 等软件。 绘画,商用,Adobe AI 绘画 · 图像 AI 绘画 · 图像 AI Image &amp; Art Adobe Firefly Adobe's commercially safe generative images, integrated with Photoshop and Creative Cloud." data-category="image" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/adobe-firefly.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(28, 62%, 52%)" aria-hidden="true">A</span>
+      <div class="tool-title">
+        <h3>Adobe Firefly</h3>
+        <span class="tool-cat">🎨 AI 绘画 · 图像</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Adobe 生成式图像工具，训练数据合规、可商用，深度集成 Photoshop 等软件。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="通义万相 阿里图像生成大模型，支持文生图、图生图与视频生成，中文语义理解好。 绘画,阿里,国产 AI 绘画 · 图像 AI 绘画 · 图像 AI Image &amp; Art Wanx Alibaba's image model for text-to-image, image editing and video generation." data-category="image" data-pricing="free">
+  <a class="tool-card-link" href="tool/t-138.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(352, 62%, 52%)" aria-hidden="true">通</span>
+      <div class="tool-title">
+        <h3>通义万相</h3>
+        <span class="tool-cat">🎨 AI 绘画 · 图像</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">阿里图像生成大模型，支持文生图、图生图与视频生成，中文语义理解好。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="文心一格 百度 AI 绘画平台，中文提示词理解能力强，覆盖多种艺术风格。 绘画,百度,国产 AI 绘画 · 图像 AI 绘画 · 图像 AI Image &amp; Art Yige AI Baidu's AI art platform with strong Chinese prompt understanding and many art styles." data-category="image" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/t-139.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(168, 62%, 52%)" aria-hidden="true">文</span>
+      <div class="tool-title">
+        <h3>文心一格</h3>
+        <span class="tool-cat">🎨 AI 绘画 · 图像</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">百度 AI 绘画平台，中文提示词理解能力强，覆盖多种艺术风格。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Leonardo.Ai 面向游戏与设计的 AI 图像生成平台，模型丰富，支持商用授权。 绘画,游戏,设计 AI 绘画 · 图像 AI 绘画 · 图像 AI Image &amp; Art Leonardo.Ai An AI image platform for game art and design with rich models and commercial licensing." data-category="image" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/leonardo-ai.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(106, 62%, 52%)" aria-hidden="true">L</span>
+      <div class="tool-title">
+        <h3>Leonardo.Ai</h3>
+        <span class="tool-cat">🎨 AI 绘画 · 图像</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">面向游戏与设计的 AI 图像生成平台，模型丰富，支持商用授权。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Ideogram 擅长图中文字渲染的 AI 图像工具，适合海报、Logo 与排版设计。 绘画,文字渲染,海报 AI 绘画 · 图像 AI 绘画 · 图像 AI Image &amp; Art Ideogram An image generator that excels at typography, ideal for posters, logos and layouts." data-category="image" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/ideogram.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(268, 62%, 52%)" aria-hidden="true">I</span>
+      <div class="tool-title">
+        <h3>Ideogram</h3>
+        <span class="tool-cat">🎨 AI 绘画 · 图像</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">擅长图中文字渲染的 AI 图像工具，适合海报、Logo 与排版设计。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Recraft 面向设计师的 AI 工具，支持矢量图、图标与品牌素材生成。 设计,矢量,图标 AI 绘画 · 图像 AI 绘画 · 图像 AI Image &amp; Art Recraft A designer-focused AI tool for vector art, icons and on-brand assets." data-category="image" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/recraft.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(261, 62%, 52%)" aria-hidden="true">R</span>
+      <div class="tool-title">
+        <h3>Recraft</h3>
+        <span class="tool-cat">🎨 AI 绘画 · 图像</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">面向设计师的 AI 工具，支持矢量图、图标与品牌素材生成。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Seedance 字节跳动视频生成模型，擅长运动一致性与画面连贯度。 视频,字节跳动,国产 AI 视频生成 AI 视频生成 AI Video Generation Seedance ByteDance's video generation model known for motion consistency and coherence." data-category="video" data-pricing="paid">
+  <a class="tool-card-link" href="tool/seedance.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(312, 62%, 52%)" aria-hidden="true">S</span>
+      <div class="tool-title">
+        <h3>Seedance</h3>
+        <span class="tool-cat">🎬 AI 视频生成</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">字节跳动视频生成模型，擅长运动一致性与画面连贯度。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="海螺 AI 视频 MiniMax 视频生成工具，物理运动真实，支持文生视频与图生视频。 视频,MiniMax,国产 AI 视频生成 AI 视频生成 AI Video Generation Hailuo AI Video MiniMax's video generator with realistic physics for text- and image-to-video." data-category="video" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/ai-3.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(318, 62%, 52%)" aria-hidden="true">海</span>
+      <div class="tool-title">
+        <h3>海螺 AI 视频</h3>
+        <span class="tool-cat">🎬 AI 视频生成</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">MiniMax 视频生成工具，物理运动真实，支持文生视频与图生视频。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Pika 轻量易上手的 AI 视频生成工具，内置丰富特效模板。 视频,特效 AI 视频生成 AI 视频生成 AI Video Generation Pika An easy-to-use AI video generator with a rich library of effects and templates." data-category="video" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/pika.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(359, 62%, 52%)" aria-hidden="true">P</span>
+      <div class="tool-title">
+        <h3>Pika</h3>
+        <span class="tool-cat">🎬 AI 视频生成</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">轻量易上手的 AI 视频生成工具，内置丰富特效模板。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Luma Dream Machine Luma AI 视频生成，运动自然流畅，支持从图像生成视频。 视频,3D AI 视频生成 AI 视频生成 AI Video Generation Luma Dream Machine Luma AI's video generator with natural motion and image-to-video support." data-category="video" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/luma-dream-machine.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(55, 62%, 52%)" aria-hidden="true">L</span>
+      <div class="tool-title">
+        <h3>Luma Dream Machine</h3>
+        <span class="tool-cat">🎬 AI 视频生成</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Luma AI 视频生成，运动自然流畅，支持从图像生成视频。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Google Flow (Veo) 谷歌基于 Veo 模型的视频创作工具，可生成电影级镜头与场景。 视频,谷歌,Veo AI 视频生成 AI 视频生成 AI Video Generation Google Flow (Veo) Google's Veo-powered studio for cinematic shots and scenes." data-category="video" data-pricing="paid">
+  <a class="tool-card-link" href="tool/google-flow-veo.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(286, 62%, 52%)" aria-hidden="true">G</span>
+      <div class="tool-title">
+        <h3>Google Flow (Veo)</h3>
+        <span class="tool-cat">🎬 AI 视频生成</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">谷歌基于 Veo 模型的视频创作工具，可生成电影级镜头与场景。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="HeyGen AI 数字人视频与视频翻译平台，口型同步自然，适合营销与出海内容。 数字人,口型同步,翻译 AI 视频生成 AI 视频生成 AI Video Generation HeyGen AI avatar videos and video translation with natural lip sync for global content." data-category="video" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/heygen.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(276, 62%, 52%)" aria-hidden="true">H</span>
+      <div class="tool-title">
+        <h3>HeyGen</h3>
+        <span class="tool-cat">🎬 AI 视频生成</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 数字人视频与视频翻译平台，口型同步自然，适合营销与出海内容。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Synthesia 企业级 AI 数字人视频制作平台，支持多语言配音与团队协作。 数字人,企业 AI 视频生成 AI 视频生成 AI Video Generation Synthesia An enterprise AI avatar video platform with multilingual voiceover and team collaboration." data-category="video" data-pricing="paid">
+  <a class="tool-card-link" href="tool/synthesia.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(82, 62%, 52%)" aria-hidden="true">S</span>
+      <div class="tool-title">
+        <h3>Synthesia</h3>
+        <span class="tool-cat">🎬 AI 视频生成</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">企业级 AI 数字人视频制作平台，支持多语言配音与团队协作。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Descript 文本驱动的音视频编辑工具，自动转录、去除口癖、剪辑像改文档一样简单。 剪辑,播客,转录 AI 视频生成 AI 视频生成 AI Video Generation Descript A text-based audio and video editor that transcribes, removes filler words and edits like a document." data-category="video" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/descript.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(260, 62%, 52%)" aria-hidden="true">D</span>
+      <div class="tool-title">
+        <h3>Descript</h3>
+        <span class="tool-cat">🎬 AI 视频生成</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">文本驱动的音视频编辑工具，自动转录、去除口癖、剪辑像改文档一样简单。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="腾讯智影 腾讯 AI 视频创作平台，支持数字人播报、智能剪辑与文本配音。 数字人,剪辑,国产 AI 视频生成 AI 视频生成 AI Video Generation Tencent Zhiying Tencent's AI video studio with digital humans, smart editing and text-to-speech." data-category="video" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/t-153.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(56, 62%, 52%)" aria-hidden="true">腾</span>
+      <div class="tool-title">
+        <h3>腾讯智影</h3>
+        <span class="tool-cat">🎬 AI 视频生成</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">腾讯 AI 视频创作平台，支持数字人播报、智能剪辑与文本配音。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Udio 高质量 AI 音乐生成工具，风格多样，适合音乐创作者与内容配乐。 音乐,作曲 AI 音频 · 音乐 AI 音频 · 音乐 AI Audio &amp; Music Udio High-quality AI music generation across many genres for creators and soundtracks." data-category="audio" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/udio.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(101, 62%, 52%)" aria-hidden="true">U</span>
+      <div class="tool-title">
+        <h3>Udio</h3>
+        <span class="tool-cat">🎵 AI 音频 · 音乐</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">高质量 AI 音乐生成工具，风格多样，适合音乐创作者与内容配乐。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="海螺音乐 MiniMax AI 音乐生成，中文歌曲质量领先，支持翻唱与高速生成。 音乐,MiniMax,中文歌曲 AI 音频 · 音乐 AI 音频 · 音乐 AI Audio &amp; Music Hailuo Music MiniMax's music generator with leading Chinese vocals, cover songs and fast output." data-category="audio" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/t-156.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(336, 62%, 52%)" aria-hidden="true">海</span>
+      <div class="tool-title">
+        <h3>海螺音乐</h3>
+        <span class="tool-cat">🎵 AI 音频 · 音乐</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">MiniMax AI 音乐生成，中文歌曲质量领先，支持翻唱与高速生成。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="讯飞智作 科大讯飞 AI 配音与语音合成工具，中文音库丰富，适合视频旁白。 配音,中文,讯飞 AI 音频 · 音乐 AI 音频 · 音乐 AI Audio &amp; Music iFlytek Voice Studio iFlytek's Chinese AI voiceover and speech synthesis with a rich voice library." data-category="audio" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/t-158.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(33, 62%, 52%)" aria-hidden="true">讯</span>
+      <div class="tool-title">
+        <h3>讯飞智作</h3>
+        <span class="tool-cat">🎵 AI 音频 · 音乐</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">科大讯飞 AI 配音与语音合成工具，中文音库丰富，适合视频旁白。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="TME Studio 腾讯音乐智能创作助手，提供作词、作曲、音轨分离等 AI 能力。 音乐,腾讯,国产 AI 音频 · 音乐 AI 音频 · 音乐 AI Audio &amp; Music TME Studio Tencent Music's AI assistant for lyrics, composition and stem separation." data-category="audio" data-pricing="free">
+  <a class="tool-card-link" href="tool/tme-studio.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(354, 62%, 52%)" aria-hidden="true">T</span>
+      <div class="tool-title">
+        <h3>TME Studio</h3>
+        <span class="tool-cat">🎵 AI 音频 · 音乐</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">腾讯音乐智能创作助手，提供作词、作曲、音轨分离等 AI 能力。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Adobe Podcast AI 音频降噪与人声增强工具，一键提升播客与录音质量。 降噪,播客,人声 AI 音频 · 音乐 AI 音频 · 音乐 AI Audio &amp; Music Adobe Podcast AI noise removal and voice enhancement for podcasts and recordings." data-category="audio" data-pricing="free">
+  <a class="tool-card-link" href="tool/adobe-podcast.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(235, 62%, 52%)" aria-hidden="true">A</span>
+      <div class="tool-title">
+        <h3>Adobe Podcast</h3>
+        <span class="tool-cat">🎵 AI 音频 · 音乐</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 音频降噪与人声增强工具，一键提升播客与录音质量。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Murf AI AI 配音平台，提供大量逼真音色，适合广告、课件与视频配音。 配音,多语言 AI 音频 · 音乐 AI 音频 · 音乐 AI Audio &amp; Music Murf AI An AI voiceover platform with lifelike voices for ads, courses and videos." data-category="audio" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/murf-ai.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(220, 62%, 52%)" aria-hidden="true">M</span>
+      <div class="tool-title">
+        <h3>Murf AI</h3>
+        <span class="tool-cat">🎵 AI 音频 · 音乐</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 配音平台，提供大量逼真音色，适合广告、课件与视频配音。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Stable Audio Stability AI 音频生成工具，可生成音乐与音效素材。 音效,音乐,开源 AI 音频 · 音乐 AI 音频 · 音乐 AI Audio &amp; Music Stable Audio Stability AI's generator for music and sound effects." data-category="audio" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/stable-audio.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(233, 62%, 52%)" aria-hidden="true">S</span>
+      <div class="tool-title">
+        <h3>Stable Audio</h3>
+        <span class="tool-cat">🎵 AI 音频 · 音乐</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Stability AI 音频生成工具，可生成音乐与音效素材。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Claude Code Anthropic 终端编码智能体，擅长复杂仓库级开发与重构。 终端,智能体,Anthropic AI 编程开发 AI 编程开发 AI Coding &amp; Dev Claude Code Anthropic's terminal coding agent for complex repository-level work and refactoring." data-category="coding" data-pricing="paid">
+  <a class="tool-card-link" href="tool/claude-code.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(311, 62%, 52%)" aria-hidden="true">C</span>
+      <div class="tool-title">
+        <h3>Claude Code</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Anthropic 终端编码智能体，擅长复杂仓库级开发与重构。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Windsurf 智能体式 AI 编辑器，Cascade 流程可自动完成多步开发任务。 编辑器,智能体 AI 编程开发 AI 编程开发 AI Coding &amp; Dev Windsurf An agentic AI editor whose Cascade flow completes multi-step development tasks." data-category="coding" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/windsurf.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(190, 62%, 52%)" aria-hidden="true">W</span>
+      <div class="tool-title">
+        <h3>Windsurf</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">智能体式 AI 编辑器，Cascade 流程可自动完成多步开发任务。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Trae 字节跳动 AI 原生 IDE，中文友好，集成智能体与多模型开发能力。 IDE,中文,字节跳动 AI 编程开发 AI 编程开发 AI Coding &amp; Dev Trae ByteDance's AI-native IDE with agents and multi-model support, friendly to Chinese users." data-category="coding" data-pricing="free">
+  <a class="tool-card-link" href="tool/trae.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(66, 62%, 52%)" aria-hidden="true">T</span>
+      <div class="tool-title">
+        <h3>Trae</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">字节跳动 AI 原生 IDE，中文友好，集成智能体与多模型开发能力。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Codeium 免费 AI 代码补全与聊天工具，支持多语言、多 IDE。 代码补全,多语言 AI 编程开发 AI 编程开发 AI Coding &amp; Dev Codeium Free AI code completion and chat across many languages and IDEs." data-category="coding" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/codeium.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(20, 62%, 52%)" aria-hidden="true">C</span>
+      <div class="tool-title">
+        <h3>Codeium</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">免费 AI 代码补全与聊天工具，支持多语言、多 IDE。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Tabnine 隐私优先的 AI 代码助手，支持本地 / 私有化部署。 代码补全,隐私 AI 编程开发 AI 编程开发 AI Coding &amp; Dev Tabnine A privacy-first AI coding assistant with local and self-hosted deployment." data-category="coding" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/tabnine.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(255, 62%, 52%)" aria-hidden="true">T</span>
+      <div class="tool-title">
+        <h3>Tabnine</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">隐私优先的 AI 代码助手，支持本地 / 私有化部署。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Replit 云端 IDE 与 AI 编程智能体，从提示词到部署一站式完成。 云端IDE,智能体 AI 编程开发 AI 编程开发 AI Coding &amp; Dev Replit A cloud IDE and AI coding agent that takes you from prompt to deployment." data-category="coding" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/replit.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(114, 62%, 52%)" aria-hidden="true">R</span>
+      <div class="tool-title">
+        <h3>Replit</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">云端 IDE 与 AI 编程智能体，从提示词到部署一站式完成。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="v0 by Vercel 用自然语言生成前端界面与 React / Tailwind 代码。 前端,UI,生成代码 AI 编程开发 AI 编程开发 AI Coding &amp; Dev v0 by Vercel Generate front-end UI and React/Tailwind code from natural language." data-category="coding" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/v0-by-vercel.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(338, 62%, 52%)" aria-hidden="true">V</span>
+      <div class="tool-title">
+        <h3>v0 by Vercel</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">用自然语言生成前端界面与 React / Tailwind 代码。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Bolt.new 浏览器内全栈 AI 开发环境，用提示词直接生成并运行应用。 全栈,生成应用 AI 编程开发 AI 编程开发 AI Coding &amp; Dev Bolt.new A browser-based full-stack AI environment that builds and runs apps from prompts." data-category="coding" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/bolt-new.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(207, 62%, 52%)" aria-hidden="true">B</span>
+      <div class="tool-title">
+        <h3>Bolt.new</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">浏览器内全栈 AI 开发环境，用提示词直接生成并运行应用。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Lovable 对话式全栈应用生成平台，快速搭建产品原型与网站。 全栈,对话生成 AI 编程开发 AI 编程开发 AI Coding &amp; Dev Lovable A conversational full-stack app builder for fast prototypes and websites." data-category="coding" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/lovable.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(229, 62%, 52%)" aria-hidden="true">L</span>
+      <div class="tool-title">
+        <h3>Lovable</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">对话式全栈应用生成平台，快速搭建产品原型与网站。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="CodeGeeX 智谱开源多语言代码助手，支持主流 IDE 与国产开发环境。 代码助手,开源,国产 AI 编程开发 AI 编程开发 AI Coding &amp; Dev CodeGeeX Zhipu's open-source multilingual coding assistant for mainstream IDEs." data-category="coding" data-pricing="free">
+  <a class="tool-card-link" href="tool/codegeex.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(350, 62%, 52%)" aria-hidden="true">C</span>
+      <div class="tool-title">
+        <h3>CodeGeeX</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">智谱开源多语言代码助手，支持主流 IDE 与国产开发环境。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="通义灵码 阿里 AI 编码助手，支持中文注释、代码生成与单元测试。 代码助手,阿里,国产 AI 编程开发 AI 编程开发 AI Coding &amp; Dev Tongyi Lingma Alibaba's AI coding assistant with Chinese comments, code generation and unit tests." data-category="coding" data-pricing="free">
+  <a class="tool-card-link" href="tool/t-175.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(251, 62%, 52%)" aria-hidden="true">通</span>
+      <div class="tool-title">
+        <h3>通义灵码</h3>
+        <span class="tool-cat">⌨️ AI 编程开发</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">阿里 AI 编码助手，支持中文注释、代码生成与单元测试。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Notion AI Notion 内置 AI，集写作、总结、翻译与任务管理于一体。 写作,笔记,知识库 AI 写作 AI 写作 AI Writing Notion AI AI built into Notion for writing, summarizing, translation and task management." data-category="writing" data-pricing="paid">
+  <a class="tool-card-link" href="tool/notion-ai.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(171, 62%, 52%)" aria-hidden="true">N</span>
+      <div class="tool-title">
+        <h3>Notion AI</h3>
+        <span class="tool-cat">✍️ AI 写作</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Notion 内置 AI，集写作、总结、翻译与任务管理于一体。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Grammarly 英文写作语法与风格助手，支持生成式改写与语气调整。 英文写作,语法纠错 AI 写作 AI 写作 AI Writing Grammarly An English grammar and style assistant with generative rewriting and tone control." data-category="writing" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/grammarly.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(340, 62%, 52%)" aria-hidden="true">G</span>
+      <div class="tool-title">
+        <h3>Grammarly</h3>
+        <span class="tool-cat">✍️ AI 写作</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">英文写作语法与风格助手，支持生成式改写与语气调整。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Jasper 面向营销团队的 AI 文案平台，保持品牌语气一致。 营销文案,品牌 AI 写作 AI 写作 AI Writing Jasper An AI copywriting platform for marketing teams with a consistent brand voice." data-category="writing" data-pricing="paid">
+  <a class="tool-card-link" href="tool/jasper.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(73, 62%, 52%)" aria-hidden="true">J</span>
+      <div class="tool-title">
+        <h3>Jasper</h3>
+        <span class="tool-cat">✍️ AI 写作</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">面向营销团队的 AI 文案平台，保持品牌语气一致。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Copy.ai AI 营销文案生成与销售工作流自动化平台。 营销,工作流 AI 写作 AI 写作 AI Writing Copy.ai AI marketing copy generation and sales workflow automation." data-category="writing" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/copy-ai.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(329, 62%, 52%)" aria-hidden="true">C</span>
+      <div class="tool-title">
+        <h3>Copy.ai</h3>
+        <span class="tool-cat">✍️ AI 写作</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 营销文案生成与销售工作流自动化平台。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="QuillBot 英文改写、润色与摘要工具，适合论文、邮件与内容创作。 改写,润色,摘要 AI 写作 AI 写作 AI Writing QuillBot English paraphrasing, polishing and summarizing for papers, emails and content." data-category="writing" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/quillbot.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(2, 62%, 52%)" aria-hidden="true">Q</span>
+      <div class="tool-title">
+        <h3>QuillBot</h3>
+        <span class="tool-cat">✍️ AI 写作</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">英文改写、润色与摘要工具，适合论文、邮件与内容创作。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="秘塔写作猫 中文 AI 写作与校对工具，支持纠错、润色与改写。 中文写作,校对 AI 写作 AI 写作 AI Writing Xiezuocat Chinese AI writing and proofreading with correction, polishing and rewriting." data-category="writing" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/t-181.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(52, 62%, 52%)" aria-hidden="true">秘</span>
+      <div class="tool-title">
+        <h3>秘塔写作猫</h3>
+        <span class="tool-cat">✍️ AI 写作</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">中文 AI 写作与校对工具，支持纠错、润色与改写。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="火龙果写作 中文智能写作助手，提供纠错、润色、改写与续写能力。 中文写作,纠错 AI 写作 AI 写作 AI Writing Pitaya Writing A Chinese smart writing assistant with correction, polishing and continuation." data-category="writing" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/t-182.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(265, 62%, 52%)" aria-hidden="true">火</span>
+      <div class="tool-title">
+        <h3>火龙果写作</h3>
+        <span class="tool-cat">✍️ AI 写作</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">中文智能写作助手，提供纠错、润色、改写与续写能力。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Beautiful.ai AI 智能排版演示文稿工具，自动生成专业版式。 PPT,智能排版 AI 办公 · 演示 AI 办公 · 演示 AI Productivity &amp; Slides Beautiful.ai An AI-powered presentation builder with smart, professional layouts." data-category="office" data-pricing="paid">
+  <a class="tool-card-link" href="tool/beautiful-ai.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(37, 62%, 52%)" aria-hidden="true">B</span>
+      <div class="tool-title">
+        <h3>Beautiful.ai</h3>
+        <span class="tool-cat">📊 AI 办公 · 演示</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 智能排版演示文稿工具，自动生成专业版式。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Tome AI 叙事化演示与故事板生成工具，适合路演与方案汇报。 演示,叙事 AI 办公 · 演示 AI 办公 · 演示 AI Productivity &amp; Slides Tome AI narrative presentations and storyboards for pitches and proposals." data-category="office" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/tome.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(75, 62%, 52%)" aria-hidden="true">T</span>
+      <div class="tool-title">
+        <h3>Tome</h3>
+        <span class="tool-cat">📊 AI 办公 · 演示</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 叙事化演示与故事板生成工具，适合路演与方案汇报。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Canva Magic Studio Canva AI 设计套件，一键生成、改图、去背景与文案。 设计,办公,模板 AI 办公 · 演示 AI 办公 · 演示 AI Productivity &amp; Slides Canva Magic Studio Canva's AI suite for generating designs, removing backgrounds and copywriting." data-category="office" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/canva-magic-studio.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(166, 62%, 52%)" aria-hidden="true">C</span>
+      <div class="tool-title">
+        <h3>Canva Magic Studio</h3>
+        <span class="tool-cat">📊 AI 办公 · 演示</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Canva AI 设计套件，一键生成、改图、去背景与文案。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Microsoft 365 Copilot Office 全家桶 AI 助手，覆盖 Word、Excel、PowerPoint 与 Teams。 Office,微软 AI 办公 · 演示 AI 办公 · 演示 AI Productivity &amp; Slides Microsoft 365 Copilot AI across Word, Excel, PowerPoint and Teams." data-category="office" data-pricing="paid">
+  <a class="tool-card-link" href="tool/microsoft-365-copilot.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(12, 62%, 52%)" aria-hidden="true">M</span>
+      <div class="tool-title">
+        <h3>Microsoft 365 Copilot</h3>
+        <span class="tool-cat">📊 AI 办公 · 演示</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Office 全家桶 AI 助手，覆盖 Word、Excel、PowerPoint 与 Teams。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="百度文库 AI AI 文档生成、总结与 PPT 制作工具，中文资料丰富。 文档,PPT,国产 AI 办公 · 演示 AI 办公 · 演示 AI Productivity &amp; Slides Baidu Wenku AI AI document generation, summaries and slide creation with rich Chinese resources." data-category="office" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/ai-4.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(356, 62%, 52%)" aria-hidden="true">百</span>
+      <div class="tool-title">
+        <h3>百度文库 AI</h3>
+        <span class="tool-cat">📊 AI 办公 · 演示</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 文档生成、总结与 PPT 制作工具，中文资料丰富。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="WPS AI 金山办公 AI，覆盖文档写作、表格分析与演示生成。 办公,国产,金山 AI 办公 · 演示 AI 办公 · 演示 AI Productivity &amp; Slides WPS AI Kingsoft's AI for document writing, spreadsheet analysis and presentations." data-category="office" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/wps-ai.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(30, 62%, 52%)" aria-hidden="true">W</span>
+      <div class="tool-title">
+        <h3>WPS AI</h3>
+        <span class="tool-cat">📊 AI 办公 · 演示</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">金山办公 AI，覆盖文档写作、表格分析与演示生成。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="讯飞智文 讯飞 AI 一键生成 PPT 与文档，中文内容生成质量好。 PPT,讯飞,国产 AI 办公 · 演示 AI 办公 · 演示 AI Productivity &amp; Slides iFlytek Zhiwen iFlytek's one-click AI presentation and document generator for Chinese content." data-category="office" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/t-190.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(308, 62%, 52%)" aria-hidden="true">讯</span>
+      <div class="tool-title">
+        <h3>讯飞智文</h3>
+        <span class="tool-cat">📊 AI 办公 · 演示</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">讯飞 AI 一键生成 PPT 与文档，中文内容生成质量好。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Mapify 一键把文档、网页或视频转成结构化思维导图。 思维导图,总结 AI 办公 · 演示 AI 办公 · 演示 AI Productivity &amp; Slides Mapify Turn documents, webpages and videos into structured mind maps." data-category="office" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/mapify.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(224, 62%, 52%)" aria-hidden="true">M</span>
+      <div class="tool-title">
+        <h3>Mapify</h3>
+        <span class="tool-cat">📊 AI 办公 · 演示</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">一键把文档、网页或视频转成结构化思维导图。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="天工 AI 搜索 昆仑万维 AI 搜索与助手，支持联网问答与多模态。 搜索,助手,国产 AI 搜索 AI 搜索 AI Search Tiangong AI Search Kunlun's AI search and assistant with live Q&amp;A and multimodal support." data-category="search" data-pricing="free">
+  <a class="tool-card-link" href="tool/ai-6.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(266, 62%, 52%)" aria-hidden="true">天</span>
+      <div class="tool-title">
+        <h3>天工 AI 搜索</h3>
+        <span class="tool-cat">🔎 AI 搜索</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">昆仑万维 AI 搜索与助手，支持联网问答与多模态。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="纳米 AI 搜索 360 纳米 AI 搜索，提供多模态搜索与智能体问答。 搜索,智能体,国产 AI 搜索 AI 搜索 AI Search Nami AI Search 360's multimodal AI search with agent-based Q&amp;A." data-category="search" data-pricing="free">
+  <a class="tool-card-link" href="tool/ai-7.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(358, 62%, 52%)" aria-hidden="true">纳</span>
+      <div class="tool-title">
+        <h3>纳米 AI 搜索</h3>
+        <span class="tool-cat">🔎 AI 搜索</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">360 纳米 AI 搜索，提供多模态搜索与智能体问答。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Phind 面向开发者的 AI 搜索引擎，擅长技术问题与代码解答。 搜索,开发者 AI 搜索 AI 搜索 AI Search Phind An AI search engine for developers, strong at technical questions and code." data-category="search" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/phind.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(79, 62%, 52%)" aria-hidden="true">P</span>
+      <div class="tool-title">
+        <h3>Phind</h3>
+        <span class="tool-cat">🔎 AI 搜索</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">面向开发者的 AI 搜索引擎，擅长技术问题与代码解答。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Consensus 基于科学论文的 AI 学术搜索，直接给出研究结论。 学术,论文 AI 搜索 AI 搜索 AI Search Consensus AI academic search that surfaces findings directly from research papers." data-category="search" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/consensus.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(31, 62%, 52%)" aria-hidden="true">C</span>
+      <div class="tool-title">
+        <h3>Consensus</h3>
+        <span class="tool-cat">🔎 AI 搜索</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">基于科学论文的 AI 学术搜索，直接给出研究结论。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Exa 面向 AI 应用的语义搜索，提供高质量网页检索 API。 搜索API,语义 AI 搜索 AI 搜索 AI Search Exa A semantic web search API for AI applications with high-quality retrieval." data-category="search" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/exa.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(286, 62%, 52%)" aria-hidden="true">E</span>
+      <div class="tool-title">
+        <h3>Exa</h3>
+        <span class="tool-cat">🔎 AI 搜索</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">面向 AI 应用的语义搜索，提供高质量网页检索 API。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="博查 AI 中文 AI 搜索 API 服务，为应用提供实时联网检索能力。 搜索API,中文 AI 搜索 AI 搜索 AI Search Bocha AI A Chinese AI search API providing real-time web retrieval for apps." data-category="search" data-pricing="paid">
+  <a class="tool-card-link" href="tool/ai-8.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(285, 62%, 52%)" aria-hidden="true">博</span>
+      <div class="tool-title">
+        <h3>博查 AI</h3>
+        <span class="tool-cat">🔎 AI 搜索</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">中文 AI 搜索 API 服务，为应用提供实时联网检索能力。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Figma AI Figma 内置 AI 设计助手，支持内容生成、改写与快速原型。 设计,UI,协作 AI 设计 AI 设计 AI Design Figma AI AI inside Figma for content generation, rewriting and rapid prototyping." data-category="design" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/figma-ai.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(144, 62%, 52%)" aria-hidden="true">F</span>
+      <div class="tool-title">
+        <h3>Figma AI</h3>
+        <span class="tool-cat">🖌️ AI 设计</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Figma 内置 AI 设计助手，支持内容生成、改写与快速原型。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Uizard 用文字或截图快速生成 UI 设计稿与可交互原型。 UI,原型 AI 设计 AI 设计 AI Design Uizard Turn text or screenshots into UI designs and interactive prototypes." data-category="design" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/uizard.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(293, 62%, 52%)" aria-hidden="true">U</span>
+      <div class="tool-title">
+        <h3>Uizard</h3>
+        <span class="tool-cat">🖌️ AI 设计</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">用文字或截图快速生成 UI 设计稿与可交互原型。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Framer AI AI 生成可发布网站与落地页，设计到上线一体化。 网站,落地页 AI 设计 AI 设计 AI Design Framer AI Generate publishable websites and landing pages from prompts." data-category="design" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/framer-ai.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(235, 62%, 52%)" aria-hidden="true">F</span>
+      <div class="tool-title">
+        <h3>Framer AI</h3>
+        <span class="tool-cat">🖌️ AI 设计</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 生成可发布网站与落地页，设计到上线一体化。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Galileo AI 文字生成高质量 UI 设计稿，适合快速探索界面方案。 UI,生成设计 AI 设计 AI 设计 AI Design Galileo AI Text-to-UI design generation for quickly exploring interface directions." data-category="design" data-pricing="paid">
+  <a class="tool-card-link" href="tool/galileo-ai.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(1, 62%, 52%)" aria-hidden="true">G</span>
+      <div class="tool-title">
+        <h3>Galileo AI</h3>
+        <span class="tool-cat">🖌️ AI 设计</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">文字生成高质量 UI 设计稿，适合快速探索界面方案。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Khroma AI 配色工具，学习你的色彩偏好并生成专属色板。 配色,色板 AI 设计 AI 设计 AI Design Khroma An AI color tool that learns your preferences and generates palettes." data-category="design" data-pricing="free">
+  <a class="tool-card-link" href="tool/khroma.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(70, 62%, 52%)" aria-hidden="true">K</span>
+      <div class="tool-title">
+        <h3>Khroma</h3>
+        <span class="tool-cat">🖌️ AI 设计</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 配色工具，学习你的色彩偏好并生成专属色板。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Looka AI Logo 与品牌视觉生成工具，快速产出成套品牌素材。 Logo,品牌 AI 设计 AI 设计 AI Design Looka An AI logo and brand identity generator with complete brand kits." data-category="design" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/looka.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(322, 62%, 52%)" aria-hidden="true">L</span>
+      <div class="tool-title">
+        <h3>Looka</h3>
+        <span class="tool-cat">🖌️ AI 设计</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI Logo 与品牌视觉生成工具，快速产出成套品牌素材。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Motiff 妙多 AI 驱动的界面设计工具，支持智能布局与设计生成。 设计,UI,国产 AI 设计 AI 设计 AI Design Motiff An AI-powered interface design tool with smart layout and generation." data-category="design" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/motiff.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(162, 62%, 52%)" aria-hidden="true">M</span>
+      <div class="tool-title">
+        <h3>Motiff 妙多</h3>
+        <span class="tool-cat">🖌️ AI 设计</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 驱动的界面设计工具，支持智能布局与设计生成。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Visily 团队友好的 AI UI 设计生成工具，非设计师也能快速出稿。 UI,原型,团队 AI 设计 AI 设计 AI Design Visily A team-friendly AI UI design generator for non-designers." data-category="design" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/visily.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(310, 62%, 52%)" aria-hidden="true">V</span>
+      <div class="tool-title">
+        <h3>Visily</h3>
+        <span class="tool-cat">🖌️ AI 设计</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">团队友好的 AI UI 设计生成工具，非设计师也能快速出稿。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="稿定 AI 中文在线设计平台，提供 AI 抠图、生成与电商图片制作。 设计,中文,电商 AI 设计 AI 设计 AI Design Gaoding AI A Chinese online design platform with AI cutout, generation and e-commerce graphics." data-category="design" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/ai-9.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(165, 62%, 52%)" aria-hidden="true">稿</span>
+      <div class="tool-title">
+        <h3>稿定 AI</h3>
+        <span class="tool-cat">🖌️ AI 设计</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">中文在线设计平台，提供 AI 抠图、生成与电商图片制作。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Zapier 连接数千款应用的自动化平台，内置 AI 动作与智能体。 自动化,集成 AI Agent · 自动化 AI Agent · 自动化 AI Agents &amp; Automation Zapier An automation platform connecting thousands of apps with AI actions and agents." data-category="agent" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/zapier.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(349, 62%, 52%)" aria-hidden="true">Z</span>
+      <div class="tool-title">
+        <h3>Zapier</h3>
+        <span class="tool-cat">🤖 AI Agent · 自动化</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">连接数千款应用的自动化平台，内置 AI 动作与智能体。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Make 可视化自动化工作流平台，AI 节点丰富，适合复杂流程。 自动化,工作流 AI Agent · 自动化 AI Agent · 自动化 AI Agents &amp; Automation Make Visual automation workflows with rich AI nodes for complex processes." data-category="agent" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/make.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(142, 62%, 52%)" aria-hidden="true">M</span>
+      <div class="tool-title">
+        <h3>Make</h3>
+        <span class="tool-cat">🤖 AI Agent · 自动化</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">可视化自动化工作流平台，AI 节点丰富，适合复杂流程。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="n8n 开源工作流自动化工具，可自托管，对 AI 智能体支持友好。 自动化,开源,自托管 AI Agent · 自动化 AI Agent · 自动化 AI Agents &amp; Automation n8n Open-source, self-hostable workflow automation with strong AI agent support." data-category="agent" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/n8n.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(276, 62%, 52%)" aria-hidden="true">N</span>
+      <div class="tool-title">
+        <h3>n8n</h3>
+        <span class="tool-cat">🤖 AI Agent · 自动化</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">开源工作流自动化工具，可自托管，对 AI 智能体支持友好。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Dify 开源 LLM 应用开发平台，可视化编排智能体与 RAG 应用。 LLM应用,开源,编排 AI Agent · 自动化 AI Agent · 自动化 AI Agents &amp; Automation Dify An open-source LLM app platform for visual agents and RAG applications." data-category="agent" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/dify.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(216, 62%, 52%)" aria-hidden="true">D</span>
+      <div class="tool-title">
+        <h3>Dify</h3>
+        <span class="tool-cat">🤖 AI Agent · 自动化</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">开源 LLM 应用开发平台，可视化编排智能体与 RAG 应用。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="扣子 Coze 字节跳动 AI 智能体开发平台，可视化搭建并一键发布到多平台。 智能体,字节跳动,国产 AI Agent · 自动化 AI Agent · 自动化 AI Agents &amp; Automation Coze ByteDance's no-code agent builder with one-click publishing to multiple platforms." data-category="agent" data-pricing="free">
+  <a class="tool-card-link" href="tool/coze.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(66, 62%, 52%)" aria-hidden="true">扣</span>
+      <div class="tool-title">
+        <h3>扣子 Coze</h3>
+        <span class="tool-cat">🤖 AI Agent · 自动化</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">字节跳动 AI 智能体开发平台，可视化搭建并一键发布到多平台。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Manus 通用 AI 智能体，可自主规划并完成多步骤复杂任务。 通用智能体,自主任务 AI Agent · 自动化 AI Agent · 自动化 AI Agents &amp; Automation Manus A general AI agent that plans and completes multi-step tasks autonomously." data-category="agent" data-pricing="paid">
+  <a class="tool-card-link" href="tool/manus.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(336, 62%, 52%)" aria-hidden="true">M</span>
+      <div class="tool-title">
+        <h3>Manus</h3>
+        <span class="tool-cat">🤖 AI Agent · 自动化</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">通用 AI 智能体，可自主规划并完成多步骤复杂任务。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="AutoGPT 早期自主智能体框架，可自动拆解并执行目标任务。 开源,自主智能体 AI Agent · 自动化 AI Agent · 自动化 AI Agents &amp; Automation AutoGPT An early open-source autonomous agent framework for goal-driven tasks." data-category="agent" data-pricing="free">
+  <a class="tool-card-link" href="tool/autogpt.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(164, 62%, 52%)" aria-hidden="true">A</span>
+      <div class="tool-title">
+        <h3>AutoGPT</h3>
+        <span class="tool-cat">🤖 AI Agent · 自动化</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">早期自主智能体框架，可自动拆解并执行目标任务。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Flowise 开源低代码 LLM 编排工具，拖拽搭建聊天机器人与智能体。 开源,低代码,LLM编排 AI Agent · 自动化 AI Agent · 自动化 AI Agents &amp; Automation Flowise Open-source low-code LLM orchestration for chatbots and agents." data-category="agent" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/flowise.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(309, 62%, 52%)" aria-hidden="true">F</span>
+      <div class="tool-title">
+        <h3>Flowise</h3>
+        <span class="tool-cat">🤖 AI Agent · 自动化</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">开源低代码 LLM 编排工具，拖拽搭建聊天机器人与智能体。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Coze Space 扣子空间 字节扣子出品的 AI 办公智能体空间，自动完成文档与分析任务。 智能体,办公,国产 AI Agent · 自动化 AI Agent · 自动化 AI Agents &amp; Automation Coze Space ByteDance's AI workspace agent for documents, analysis and office tasks." data-category="agent" data-pricing="free">
+  <a class="tool-card-link" href="tool/coze-space.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(282, 62%, 52%)" aria-hidden="true">C</span>
+      <div class="tool-title">
+        <h3>Coze Space 扣子空间</h3>
+        <span class="tool-cat">🤖 AI Agent · 自动化</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">字节扣子出品的 AI 办公智能体空间，自动完成文档与分析任务。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="OpenAI Platform OpenAI 官方 API 平台，提供 GPT 系列模型与智能体能力。 API,GPT 大模型 · API 平台 大模型 · API 平台 LLM &amp; API Platforms OpenAI Platform OpenAI's official API for GPT models and agent capabilities." data-category="platform" data-pricing="paid">
+  <a class="tool-card-link" href="tool/openai-platform.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(89, 62%, 52%)" aria-hidden="true">O</span>
+      <div class="tool-title">
+        <h3>OpenAI Platform</h3>
+        <span class="tool-cat">🧩 大模型 · API 平台</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">OpenAI 官方 API 平台，提供 GPT 系列模型与智能体能力。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Anthropic API Anthropic 官方 API，提供 Claude 系列模型接口。 API,Claude 大模型 · API 平台 大模型 · API 平台 LLM &amp; API Platforms Anthropic API Official API access to the Claude model family." data-category="platform" data-pricing="paid">
+  <a class="tool-card-link" href="tool/anthropic-api.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(286, 62%, 52%)" aria-hidden="true">A</span>
+      <div class="tool-title">
+        <h3>Anthropic API</h3>
+        <span class="tool-cat">🧩 大模型 · API 平台</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">Anthropic 官方 API，提供 Claude 系列模型接口。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Google AI Studio 谷歌 Gemini 模型在线实验与 API 调用平台，提供免费额度。 API,Gemini 大模型 · API 平台 大模型 · API 平台 LLM &amp; API Platforms Google AI Studio Experiment with Gemini models and get API access with a free quota." data-category="platform" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/google-ai-studio.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(359, 62%, 52%)" aria-hidden="true">G</span>
+      <div class="tool-title">
+        <h3>Google AI Studio</h3>
+        <span class="tool-cat">🧩 大模型 · API 平台</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">谷歌 Gemini 模型在线实验与 API 调用平台，提供免费额度。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Ollama 本地一键运行开源大模型工具，隐私安全、离线可用。 本地部署,开源,大模型 大模型 · API 平台 大模型 · API 平台 LLM &amp; API Platforms Ollama Run open-source LLMs locally with one command, private and offline." data-category="platform" data-pricing="free">
+  <a class="tool-card-link" href="tool/ollama.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(118, 62%, 52%)" aria-hidden="true">O</span>
+      <div class="tool-title">
+        <h3>Ollama</h3>
+        <span class="tool-cat">🧩 大模型 · API 平台</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">本地一键运行开源大模型工具，隐私安全、离线可用。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="魔搭 ModelScope 阿里开源模型社区与在线推理平台，中文模型资源丰富。 开源,模型社区,阿里 大模型 · API 平台 大模型 · API 平台 LLM &amp; API Platforms ModelScope Alibaba's open model community and inference platform with rich Chinese models." data-category="platform" data-pricing="free">
+  <a class="tool-card-link" href="tool/modelscope.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(354, 62%, 52%)" aria-hidden="true">魔</span>
+      <div class="tool-title">
+        <h3>魔搭 ModelScope</h3>
+        <span class="tool-cat">🧩 大模型 · API 平台</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">阿里开源模型社区与在线推理平台，中文模型资源丰富。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="火山方舟 字节跳动大模型服务平台，提供豆包等模型的 API 与精调。 API,豆包,字节跳动 大模型 · API 平台 大模型 · API 平台 LLM &amp; API Platforms Volcano Ark ByteDance's model platform offering Doubao APIs and fine-tuning." data-category="platform" data-pricing="paid">
+  <a class="tool-card-link" href="tool/t-224.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(196, 62%, 52%)" aria-hidden="true">火</span>
+      <div class="tool-title">
+        <h3>火山方舟</h3>
+        <span class="tool-cat">🧩 大模型 · API 平台</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">字节跳动大模型服务平台，提供豆包等模型的 API 与精调。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="硅基流动 高性价比大模型 API 聚合平台，支持众多开源与闭源模型。 API,聚合,国产 大模型 · API 平台 大模型 · API 平台 LLM &amp; API Platforms SiliconFlow A cost-effective API aggregator for many open and closed models." data-category="platform" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/t-225.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(260, 62%, 52%)" aria-hidden="true">硅</span>
+      <div class="tool-title">
+        <h3>硅基流动</h3>
+        <span class="tool-cat">🧩 大模型 · API 平台</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">高性价比大模型 API 聚合平台，支持众多开源与闭源模型。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="OpenRouter 多模型统一 API 网关，一个接口调用各家主流大模型。 API,聚合,多模型 大模型 · API 平台 大模型 · API 平台 LLM &amp; API Platforms OpenRouter One API gateway to call all major LLMs from different providers." data-category="platform" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/openrouter.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(323, 62%, 52%)" aria-hidden="true">O</span>
+      <div class="tool-title">
+        <h3>OpenRouter</h3>
+        <span class="tool-cat">🧩 大模型 · API 平台</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">多模型统一 API 网关，一个接口调用各家主流大模型。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="阿里云百炼 阿里云大模型服务平台，提供通义系列模型与应用开发能力。 API,阿里,国产 大模型 · API 平台 大模型 · API 平台 LLM &amp; API Platforms Alibaba Cloud Bailian Alibaba Cloud's model platform with Qwen APIs and app development." data-category="platform" data-pricing="paid">
+  <a class="tool-card-link" href="tool/t-227.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(114, 62%, 52%)" aria-hidden="true">阿</span>
+      <div class="tool-title">
+        <h3>阿里云百炼</h3>
+        <span class="tool-cat">🧩 大模型 · API 平台</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">阿里云大模型服务平台，提供通义系列模型与应用开发能力。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Elicit AI 文献综述与研究助手，快速提取论文要点与证据。 文献综述,科研 AI 学习 · 科研 AI 学习 · 科研 AI Learning &amp; Research Elicit An AI research assistant for literature reviews and evidence extraction." data-category="research" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/elicit.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(332, 62%, 52%)" aria-hidden="true">E</span>
+      <div class="tool-title">
+        <h3>Elicit</h3>
+        <span class="tool-cat">📚 AI 学习 · 科研</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 文献综述与研究助手，快速提取论文要点与证据。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Semantic Scholar AI 驱动的学术文献搜索平台，提供引用关系与摘要。 学术,文献 AI 学习 · 科研 AI 学习 · 科研 AI Learning &amp; Research Semantic Scholar AI-powered academic search with citations and paper summaries." data-category="research" data-pricing="free">
+  <a class="tool-card-link" href="tool/semantic-scholar.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(68, 62%, 52%)" aria-hidden="true">S</span>
+      <div class="tool-title">
+        <h3>Semantic Scholar</h3>
+        <span class="tool-cat">📚 AI 学习 · 科研</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 驱动的学术文献搜索平台，提供引用关系与摘要。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-free">免费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Scholarcy 论文摘要与要点提取工具，快速生成结构化阅读卡片。 论文,摘要 AI 学习 · 科研 AI 学习 · 科研 AI Learning &amp; Research Scholarcy Extract key points and summaries from papers into structured cards." data-category="research" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/scholarcy.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(156, 62%, 52%)" aria-hidden="true">S</span>
+      <div class="tool-title">
+        <h3>Scholarcy</h3>
+        <span class="tool-cat">📚 AI 学习 · 科研</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">论文摘要与要点提取工具，快速生成结构化阅读卡片。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="SciSpace 论文阅读与 AI 解释工具，帮助理解复杂论文内容。 论文,阅读,解释 AI 学习 · 科研 AI 学习 · 科研 AI Learning &amp; Research SciSpace Read and understand papers with AI explanations and chat." data-category="research" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/scispace.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(149, 62%, 52%)" aria-hidden="true">S</span>
+      <div class="tool-title">
+        <h3>SciSpace</h3>
+        <span class="tool-cat">📚 AI 学习 · 科研</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">论文阅读与 AI 解释工具，帮助理解复杂论文内容。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Quizlet AI 生成学习卡片与测验，适合语言与知识点记忆。 学习,卡片,测验 AI 学习 · 科研 AI 学习 · 科研 AI Learning &amp; Research Quizlet AI-generated flashcards and quizzes for language and knowledge practice." data-category="research" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/quizlet.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(270, 62%, 52%)" aria-hidden="true">Q</span>
+      <div class="tool-title">
+        <h3>Quizlet</h3>
+        <span class="tool-cat">📚 AI 学习 · 科研</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 生成学习卡片与测验，适合语言与知识点记忆。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Khanmigo 可汗学院 AI 学习助手，提供个性化辅导与练习。 教育,辅导 AI 学习 · 科研 AI 学习 · 科研 AI Learning &amp; Research Khanmigo Khan Academy's AI tutor with personalized guidance and practice." data-category="research" data-pricing="paid">
+  <a class="tool-card-link" href="tool/khanmigo.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(334, 62%, 52%)" aria-hidden="true">K</span>
+      <div class="tool-title">
+        <h3>Khanmigo</h3>
+        <span class="tool-cat">📚 AI 学习 · 科研</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">可汗学院 AI 学习助手，提供个性化辅导与练习。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-paid">付费</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="知犀 AI AI 思维导图工具，一键梳理知识结构与大纲。 思维导图,国产 AI 学习 · 科研 AI 学习 · 科研 AI Learning &amp; Research Zhixi AI AI mind mapping to organize knowledge and outlines." data-category="research" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/ai-10.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(325, 62%, 52%)" aria-hidden="true">知</span>
+      <div class="tool-title">
+        <h3>知犀 AI</h3>
+        <span class="tool-cat">📚 AI 学习 · 科研</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">AI 思维导图工具，一键梳理知识结构与大纲。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="DeepL 高质量 AI 翻译工具，译文自然，适合论文、合同与文档。 翻译,文档 AI 学习 · 科研 AI 学习 · 科研 AI Learning &amp; Research DeepL High-quality AI translation with natural output for papers and contracts." data-category="research" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/deepl.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(128, 62%, 52%)" aria-hidden="true">D</span>
+      <div class="tool-title">
+        <h3>DeepL</h3>
+        <span class="tool-cat">📚 AI 学习 · 科研</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">高质量 AI 翻译工具，译文自然，适合论文、合同与文档。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+      <article class="tool-card" data-search="Mathpix 公式与手写识别工具，一键转换为 LaTeX 与可编辑文本。 公式识别,LaTeX AI 学习 · 科研 AI 学习 · 科研 AI Learning &amp; Research Mathpix Recognize formulas and handwriting and convert them to LaTeX." data-category="research" data-pricing="freemium">
+  <a class="tool-card-link" href="tool/mathpix.html">
+    <div class="tool-head">
+      <span class="tool-avatar" style="background:hsl(191, 62%, 52%)" aria-hidden="true">M</span>
+      <div class="tool-title">
+        <h3>Mathpix</h3>
+        <span class="tool-cat">📚 AI 学习 · 科研</span>
+      </div>
+      
+    </div>
+    <p class="tool-desc">公式与手写识别工具，一键转换为 LaTeX 与可编辑文本。</p>
+    <div class="tool-foot">
+      <span class="pill pricing-freemium">免费增值</span>
+      <span class="tool-go">查看详情 →</span>
+    </div>
+  </a>
+</article>
+  </div>
+  <div class="empty" id="emptyState" hidden>没有找到匹配的工具，换个关键词或筛选条件试试～</div>
+  <noscript><p class="noscript-note">当前浏览器未启用 JavaScript：筛选与即时搜索不可用，但全部工具仍可正常浏览。</p></noscript>
+</div>
+
+<section class="container home-section">
+  <div class="section-head">
+    <h2>🎬 最新视频</h2>
+    <a class="more-link" href="videos.html">查看全部 →</a>
+  </div>
+  <div class="video-grid">
+      <article class="video-card">
+  <a class="video-cover" href="https://www.bilibili.com/video/BV1xx411c7mD" target="_blank" rel="noopener">
+    <span class="cover-fallback"><span class="cover-play" aria-hidden="true">▶</span><span class="cover-title">我用 AI 造了个 AI 工具导航站：从想法到上线全记录</span></span>
+  </a>
+  <div class="video-body">
+    <h3><a href="https://www.bilibili.com/video/BV1xx411c7mD" target="_blank" rel="noopener">我用 AI 造了个 AI 工具导航站：从想法到上线全记录</a></h3>
+    <p class="video-desc">从需求梳理到技术选型，带你完整走一遍用 AI 辅助开发一个导航网站的流程，包含踩坑与优化。</p>
+    <div class="video-meta">
+      <span>2026-10-10</span>
+      <span class="bvid">BV1xx411c7mD</span>
+    </div>
+  </div>
+</article>
+      <article class="video-card">
+  <a class="video-cover" href="https://www.bilibili.com/video/BV1yy411c7mE" target="_blank" rel="noopener">
+    <span class="cover-fallback"><span class="cover-play" aria-hidden="true">▶</span><span class="cover-title">2026 年最值得收藏的 10 个 AI 神器（亲测）</span></span>
+  </a>
+  <div class="video-body">
+    <h3><a href="https://www.bilibili.com/video/BV1yy411c7mE" target="_blank" rel="noopener">2026 年最值得收藏的 10 个 AI 神器（亲测）</a></h3>
+    <p class="video-desc">实测本期推荐的十个 AI 工具，覆盖对话、绘画、视频、编程与办公，附免费额度与上手建议。</p>
+    <div class="video-meta">
+      <span>2026-10-05</span>
+      <span class="bvid">BV1yy411c7mE</span>
+    </div>
+  </div>
+</article>
+      <article class="video-card">
+  <a class="video-cover" href="https://www.bilibili.com/video/BV1zz411c7mF" target="_blank" rel="noopener">
+    <span class="cover-fallback"><span class="cover-play" aria-hidden="true">▶</span><span class="cover-title">AI 编程实战：用一句话生成一个全栈应用</span></span>
+  </a>
+  <div class="video-body">
+    <h3><a href="https://www.bilibili.com/video/BV1zz411c7mF" target="_blank" rel="noopener">AI 编程实战：用一句话生成一个全栈应用</a></h3>
+    <p class="video-desc">演示 AI 编程工具从提示词到可运行应用的完整过程，并对比几款主流工具的真实表现。</p>
+    <div class="video-meta">
+      <span>2026-09-28</span>
+      <span class="bvid">BV1zz411c7mF</span>
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+
+<section class="container home-section">
+  <div class="section-head">
+    <h2>📝 视频图文版文章</h2>
+    <a class="more-link" href="articles.html">查看全部 →</a>
+  </div>
+  <div class="article-grid">
+      <article class="article-card">
+  <a href="article/ai.html">
+    <h3>AI 编程实战：从一句提示词到可运行的全栈应用</h3>
+    <p>记录用 AI 编程工具搭建一个全栈应用的真实过程，并对比 Cursor、Claude Code 与 v0 的差异。</p>
+    <span class="muted">2026-10-21</span>
+  </a>
+</article>
+      <article class="article-card">
+  <a href="article/2026-10-ai.html">
+    <h3>2026 年最值得收藏的 10 个 AI 神器（附使用建议）</h3>
+    <p>横跨对话、绘画、视频、编程与办公，这一期挑出 10 个我高频使用、真正能提效的 AI 工具。</p>
+    <span class="muted">2026-10-21</span>
+  </a>
+</article>
+      <article class="article-card">
+  <a href="article/ai-ai.html">
+    <h3>我用 AI 造了个 AI 工具导航站：从想法到上线全记录</h3>
+    <p>完整复盘用 AI 辅助开发导航网站的流程：需求拆解、技术选型、数据库设计与后台搭建。</p>
+    <span class="muted">2026-10-21</span>
+  </a>
+</article>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span> AI 工具导航</p>
+      <p class="muted">精选优质 AI 工具，一站直达</p>
+      <p class="muted small">纯静态站点 · 可直接托管于 GitHub Pages</p>
+    </div>
+    <div class="footer-meta">
+      <p>已收录 <strong>118</strong> 款 AI 工具</p>
+      <p><a href="https://space.bilibili.com/" target="_blank" rel="noopener">↗ 我的 B 站主页</a></p>
+      <p class="muted">© 2026 AI 工具导航 · 本站仅作导航，内容版权归对应工具方所有</p>
+    </div>
+  </div>
+</footer>
+<script src="js/app.js" defer></script>
+</body>
+</html>

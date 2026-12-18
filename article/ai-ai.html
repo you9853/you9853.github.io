@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我用 AI 造了个 AI 工具导航站：从想法到上线全记录 · AI 工具导航</title>
+<meta name="description" content="完整复盘用 AI 辅助开发导航网站的流程：需求拆解、技术选型、数据库设计与后台搭建。">
+<meta name="theme-color" content="#5b5bd6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="我用 AI 造了个 AI 工具导航站：从想法到上线全记录 · AI 工具导航">
+<meta property="og:description" content="完整复盘用 AI 辅助开发导航网站的流程：需求拆解、技术选型、数据库设计与后台搭建。">
+<meta property="og:site_name" content="AI 工具导航">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="AI 工具导航">
+      <span class="brand-mark" aria-hidden="true">AI</span>
+      <span class="brand-text">AI 工具导航</span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="../index.html">工具库</a>
+      <a href="../videos.html">视频</a>
+      <a href="../articles.html" class="active" aria-current="page">文章</a>
+    </nav>
+    <form class="header-search" action="../index.html" method="get" role="search">
+      <input type="search" name="q" placeholder="搜索 AI 工具…" aria-label="搜索 AI 工具…" data-search-input>
+      <button type="submit">搜索</button>
+    </form>
+    <a class="lang-switch" href="../en/article/ai-ai.html" title="Switch to English" hreflang="en">EN</a>
+  </div>
+</header>
+<main id="main" class="site-main">
+<div class="container article-wrap">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="../articles.html">文章</a>
+    <span aria-hidden="true">/</span><span class="current">我用 AI 造了个 AI 工具导航站：从想法到上线全记录</span>
+  </nav>
+
+  <article class="article">
+    <header class="article-header">
+      <h1>我用 AI 造了个 AI 工具导航站：从想法到上线全记录</h1>
+      <div class="article-meta">
+        <span class="muted">2026-10-21</span>
+        <span class="chip chip-sm">建站</span><span class="chip chip-sm">实践</span><span class="chip chip-sm">复盘</span>
+      </div>
+    </header>
+
+    <a class="video-banner" href="https://www.bilibili.com/video/BV1xx411c7mD" target="_blank" rel="noopener">
+      <span class="video-banner-fallback" aria-hidden="true">▶</span>
+      <span class="video-banner-text">
+        <strong>我用 AI 造了个 AI 工具导航站：从想法到上线全记录</strong>
+        <span class="muted">前往 B 站观看 ↗</span>
+      </span>
+    </a>
+
+    <div class="markdown-body"><h2>为什么做这个站</h2>
+<p>市面上的 AI 工具导航不少，但要么广告太多，要么收录不全、分类混乱。作为一个科技区博主，我更想要一个<strong>自己说了算</strong>的工具库：</p>
+<ul>
+<li>收录的都是我实测过、值得推荐的工具</li>
+<li>支持关键词搜索和分类筛选</li>
+<li>每个工具都有中文介绍和<strong>官网直达链接</strong></li>
+<li>还能放我视频的图文版文章</li>
+</ul>
+<blockquote>
+<p>目标很明确：让观众点进来，30 秒内找到自己需要的 AI 工具。</p>
+</blockquote>
+<h2>技术选型</h2>
+<p>需求不复杂，但要求「能长期维护、能自己加内容」，所以最终选择了全栈方案：</p>
+<table>
+<thead>
+<tr>
+<th>层面</th>
+<th>选择</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>Node.js + Express</td>
+<td>生态成熟，上手快</td>
+</tr>
+<tr>
+<td>数据库</td>
+<td>SQLite</td>
+<td>免运维，单文件，够用</td>
+</tr>
+<tr>
+<td>模板</td>
+<td>EJS</td>
+<td>服务端渲染，利于 SEO</td>
+</tr>
+<tr>
+<td>样式</td>
+<td>手写 CSS</td>
+<td>无构建步骤，改起来快</td>
+</tr>
+</tbody></table>
+<h2>数据是怎么组织的</h2>
+<p>核心就三张表：<strong>分类、工具、文章</strong>。工具用 <code>category_id</code> 关联分类，文章用 <code>video_id</code> 关联视频。</p>
+<pre><code class="language-sql">CREATE TABLE tools (
+  id          INTEGER PRIMARY KEY AUTOINCREMENT,
+  name        TEXT NOT NULL,
+  description TEXT,
+  url         TEXT NOT NULL,
+  category_id INTEGER,
+  pricing     TEXT
+);
+</code></pre>
+<h2>后台设计</h2>
+<p>后台只需要一个管理员账号，能完成四件事：</p>
+<ol>
+<li>增删改 AI 工具、维护分类</li>
+<li>用 Markdown 写文章并实时预览</li>
+<li>添加 B 站视频卡片</li>
+<li>修改站点信息与密码</li>
+</ol>
+<h2>踩过的坑</h2>
+<ul>
+<li><strong>中文工具的 URL slug</strong>：直接转拼音不现实，最后改成「英文名生成 slug、中文名用数字 ID」的方案。</li>
+<li><strong>图标策略</strong>：外链 favicon 在断网或某些网络下会加载失败，所以改用纯 CSS 的字母色块头像，稳定且好看。</li>
+</ul>
+<h2>小结</h2>
+<p>整个项目从零到能跑，核心思路就是：<strong>先把数据结构想清楚，再让 AI 帮我写重复的代码</strong>。后续我会持续往站里加工具，欢迎收藏本页。</p>
+</div>
+  </article>
+
+  <div class="article-back"><a href="../articles.html">← 返回文章列表</a></div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span> AI 工具导航</p>
+      <p class="muted">精选优质 AI 工具，一站直达</p>
+      <p class="muted small">纯静态站点 · 可直接托管于 GitHub Pages</p>
+    </div>
+    <div class="footer-meta">
+      <p>已收录 <strong>118</strong> 款 AI 工具</p>
+      <p><a href="https://space.bilibili.com/" target="_blank" rel="noopener">↗ 我的 B 站主页</a></p>
+      <p class="muted">© 2026 AI 工具导航 · 本站仅作导航，内容版权归对应工具方所有</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
